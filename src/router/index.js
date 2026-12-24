@@ -1,5 +1,4 @@
-import { createRouter, createWebHistory } from "vue-router";
-
+import { createRouter, createWebHashHistory } from "vue-router";
 const routes = [
   {
     path: "/",
@@ -27,7 +26,6 @@ const routes = [
       },
     ],
   },
-
   //404路由，放在最后！匹配不到所有路由才命中
   {
     path: "/:pathMatch(.*)*",
@@ -35,12 +33,10 @@ const routes = [
     component: () => import("../views/NotFound.vue"),
   },
 ];
-
 const router = createRouter({
-  history: createWebHistory(),
+  history: createWebHashHistory(),
   routes,
 });
-
 //全局前置守卫改造
 router.beforeEach((to, from, next) => {
   const token = localStorage.getItem("token");
@@ -57,5 +53,4 @@ router.beforeEach((to, from, next) => {
     }
   }
 });
-
 export default router;
