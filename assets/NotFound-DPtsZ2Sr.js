@@ -1,0 +1,1 @@
+import{B as e,C as t,Q as n,W as r,n as i,v as a,w as o,x as s}from"./index-Bw9Kbhy2.js";var c={},l={class:`not-found`};function u(i,c){let u=r(`router-link`);return e(),s(`div`,l,[c[1]||=a(`h2`,null,`404页面不存在`,-1),o(u,{to:`/login`},{default:n(()=>[...c[0]||=[t(`返回登录页`,-1)]]),_:1})])}var d=i(c,[[`render`,u],[`__scopeId`,`data-v-8496e8e9`]]);export{d as default};

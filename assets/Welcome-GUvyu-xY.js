@@ -1,0 +1,1 @@
+import{B as e,n as t,v as n,x as r}from"./index-Bw9Kbhy2.js";var i={},a={class:`welcome`};function o(t,i){return e(),r(`div`,a,[...i[0]||=[n(`h2`,null,`欢迎进入后台管理系统`,-1),n(`p`,null,`左侧菜单可以切换用户列表`,-1)]])}var s=t(i,[[`render`,o],[`__scopeId`,`data-v-07ae6dc0`]]);export{s as default};
